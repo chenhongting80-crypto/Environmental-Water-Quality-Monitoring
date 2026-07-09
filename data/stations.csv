@@ -1,0 +1,7 @@
+stationId,name,region,watershed,waterUse
+ST-001,North Intake,North,Clear Creek,DRINKING
+ST-002,Reservoir Outlet,North,Clear Creek,DRINKING
+ST-003,Farm Runoff Channel,Central,Mill River,IRRIGATION
+ST-004,City Park Stream,Central,Mill River,RECREATION
+ST-005,South Treatment Outfall,South,Pine Basin,INDUSTRIAL
+ST-006,School Well,South,Pine Basin,DRINKING
